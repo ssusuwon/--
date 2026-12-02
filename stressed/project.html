@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>스트레스/분노 영화 추천</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #111;
+      color: #fff;
+      font-family: "Noto Sans KR", sans-serif;
+    }
+
+    header {
+      padding: 20px 40px;
+      background-color: #000;
+    }
+
+    header h1 {
+      color: #e50914;
+      font-size: 28px;
+      font-weight: 900;
+    }
+
+    .hero {
+      padding: 80px 40px;
+      background: linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.4));
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: #ddd;
+      font-size: 17px;
+      max-width: 600px;
+    }
+
+    .movie-list {
+      padding: 50px 40px;
+    }
+
+    .movie-list h3 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .movie-card {
+      display: inline-block;
+      width: 30%;
+      margin-right: 3%;
+      background-color: #181818;
+      border-radius: 10px;
+      overflow: hidden;
+      vertical-align: top;
+      transition: transform 0.2s;
+    }
+
+    .movie-card:last-child {
+      margin-right: 0;
+    }
+
+    .movie-card:hover {
+      transform: scale(1.05);
+    }
+
+    .poster {
+      height: 300px;
+      background-color: #333;
+    }
+
+    .movie-card h4 {
+      padding: 12px 15px 5px;
+      font-size: 18px;
+    }
+
+    .movie-card p {
+      padding: 0 15px 10px;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    .movie-card span {
+      display: inline-block;
+      margin: 0 15px 15px;
+      padding: 4px 10px;
+      background-color: #e50914;
+      border-radius: 20px;
+      font-size: 12px;
+    }
+
+    footer {
+      padding: 30px;
+      text-align: center;
+      color: #777;
+      border-top: 1px solid #222;
+    }
+
+    @media (max-width: 800px) {
+      .movie-card {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>MOODFLIX</h1>
+  </header>
+
+  <section class="hero">
+    <h2>스트레스/분노 영화 추천</h2>
+    <p>화가 나거나 스트레스를 받은 날, 감정을 해소하고 마음을 정리하는 데 도움이 되는 영화 3편을 추천합니다.</p>
+  </section>
+
+  <main class="movie-list">
+    <h3>추천 영화</h3>
+
+    <div class="movie-card">
+      <img class="poster" src="poster/johnwick.jpg" alt="존 윅 포스터">
+      <h4>존 윅</h4>
+      <p class="info">2017 · 19세 · 122분</p>
+      <p>절대 악마를 배신하지 마라.</p>
+      <p>강렬한 액션으로 답답한 감정을 해소할 수 있는 영화입니다.</p>
+      <span>#분노해소</span>
+    </div>
+
+    <div class="movie-card">
+      <img class="poster" src="poster/joker.jpg" alt="조커 포스터">
+      <h4>조커</h4>
+      <p class="info">2019 · 15세 · 123분</p>
+      <p>상상 그 이상의 전율</p>
+      <p>소외감과 억울함 속에서 분노가 커지는 과정을 통해 감정에 깊이 공감하게 되는 영화입니다.</p>
+      <span>#공감</span>
+    </div>
+
+    <div class="movie-card">
+      <img class="poster" src="poster/hardwork.png" alt="극한직업 포스터">
+      <h4>극한직업</h4>
+      <p class="info">2019 · 15세 · 111분</p>
+      <p>낮에는 치킨장사! 밤에는 잠복근무! 
+         지금까지 이런 수사는 없었다!</p>
+      <p>유쾌한 코미디와 웃음으로 긴장을 낮추고 스트레스를 가볍게 털어낼 수 있는 영화입니다.</p>
+      <span>#유쾌함</span>
+    </div>
+
+
+  </main>
+
+  <footer>
+    <p>© 2026 감정별 영화 추천 사이트</p>
+  </footer>
+</body>
+</html>
