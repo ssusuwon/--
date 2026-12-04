@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>무드 시네마 - 기분별 영화 추천</title>
+  <!-- 공통 레이아웃 -->
+  <link rel="stylesheet" href="common/layout.css">
+  <!-- 메인 페이지 전용 -->
+  <link rel="stylesheet" href="css/main.css">
+  <script src="common/config.js"></script>
+  <script src="common/layout.js" data-root="./"></script>
+</head>
+<body>
+  <main id="content">
+    <!-- 상단 배너 -->
+    <section class="hero">
+      <h1 id="hero-title">오늘 당신의 기분은 어떤가요?</h1>
+      <p id="hero-slogan"></p>
+    </section>
+
+    <!-- 기분 카테고리 카드 (config.js 내용으로 자동 생성) -->
+    <section>
+      <h2 class="section-title">기분을 골라보세요</h2>
+      <div class="mood-grid" id="mood-grid"></div>
+    </section>
+
+    <!-- 사이트 소개 -->
+    <section class="about">
+      <h2 class="section-title">이용 방법</h2>
+      <ol>
+        <li>지금 내 기분과 가장 가까운 카드를 고릅니다.</li>
+        <li>해당 기분에 맞춘 영화 추천 페이지로 이동합니다.</li>
+        <li>마음에 드는 영화를 골라 감상하세요! 🍿</li>
+      </ol>
+    </section>
+  </main>
+
+  <script>
+    // 배너 문구
+    document.getElementById("hero-slogan").textContent = SITE_CONFIG.slogan;
+
+    // 기분 카드 만들기
+    const grid = document.getElementById("mood-grid");
+    SITE_CONFIG.moods.forEach(function (mood) {
+      const card = document.createElement("a");
+      card.className = "mood-card";
+      card.href = moodHref(mood);
+      card.dataset.mood = mood.id;
+      card.style.setProperty("--mood-color", mood.color);
+      card.innerHTML =
+        '<span class="mood-emoji">' + mood.emoji + "</span>" +
+        "<h3>" + mood.title + "</h3>" +
+        "<p>" + mood.desc + "</p>" +
+        '<span class="mood-go">' + (mood.url ? "영화 보러가기 →" : "준비 중") + "</span>";
+      grid.appendChild(card);
+    });
+  </script>
+</body>
+</html>
