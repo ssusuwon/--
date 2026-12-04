@@ -51,7 +51,8 @@ const SITE_CONFIG = {
       keywords: ["스트레스", "분노", "화남", "액션", "통쾌", "짜증"],
       color: "#c0392b",
       owner: "팀원4 이름",
-      url: ""
+            url: "stressed/project.html"
+      
     }
   ]
 };
