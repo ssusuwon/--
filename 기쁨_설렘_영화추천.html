@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>기쁨/설렘 영화 추천</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #111;
+  color: #fff;
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+header {
+  padding: 20px 40px;
+  background-color: #000;
+}
+
+header h1 {
+  color: #e50914;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.hero {
+  padding: 80px 40px;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.4));
+}
+
+.hero h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #ddd;
+  font-size: 17px;
+  max-width: 600px;
+}
+
+.movie-list {
+  padding: 50px 40px;
+}
+
+.movie-list h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.movie-card {
+  display: inline-block;
+  width: 30%;
+  margin-right: 3%;
+  background-color: #181818;
+  border-radius: 10px;
+  overflow: hidden;
+  vertical-align: top;
+  transition: transform 0.2s;
+}
+
+.movie-card:last-child {
+  margin-right: 0;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+/* 포스터 원본 비율(1000 x 1481)에 맞춤 */
+.poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1000 / 1481;
+  object-fit: cover;
+  background-color: #333;
+}
+
+.movie-card h4 {
+  padding: 12px 15px 5px;
+  font-size: 18px;
+}
+
+.movie-card p {
+  padding: 0 15px 10px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.movie-card span {
+  display: inline-block;
+  margin: 0 15px 15px;
+  padding: 4px 10px;
+  background-color: #e50914;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+footer {
+  padding: 30px;
+  text-align: center;
+  color: #777;
+  border-top: 1px solid #222;
+}
+
+@media (max-width: 800px) {
+  .movie-card {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>MOODFLIX</h1>
+</header>
+
+<section class="hero">
+  <h2>기쁨/설렘 영화 추천</h2>
+  <p>기분 좋은 일이 있거나 마음이 두근거리는 날, 그 기쁨과 설렘을 더 크게 만들어 줄 영화 3편을 추천합니다.</p>
+</section>
+
+<main class="movie-list">
+  <h3>추천 영화</h3>
+
+  <div class="movie-card">
+    <img class="poster" src="poster/lalaland.webp" alt="라라랜드 포스터">
+    <h4>라라랜드</h4>
+    <p class="info">2016⋅12세⋅127분</p>
+    <p>여전히, 꿈꾸는 당신을 위하여</p>
+    <p>LA에서 만난 배우 지망생과 재즈 피아니스트의 사랑을 노래와 춤으로 그려, 보는 내내 마음이 설레는 영화입니다.</p>
+    <span>#설렘</span>
+  </div>
+
+  <div class="movie-card">
+    <img class="poster" src="poster/greatestshowman.webp" alt="위대한 쇼맨 포스터">
+    <h4>위대한 쇼맨</h4>
+    <p class="info">2017⋅12세⋅105분</p>
+    <p>불가능한 꿈이 현실이 된다</p>
+    <p>신나는 음악과 화려한 무대로 꿈을 이뤄 가는 이야기를 담아, 기쁨과 벅찬 감동을 느낄 수 있는 영화입니다.</p>
+    <span>#벅찬기쁨</span>
+  </div>
+
+  <div class="movie-card">
+    <img class="poster" src="poster/abouttime.webp" alt="어바웃 타임 포스터">
+    <h4>어바웃 타임</h4>
+    <p class="info">2013⋅15세⋅123분</p>
+    <p>인생의 모든 순간에 두 번째 기회가 있다면?</p>
+    <p>시간을 되돌릴 수 있는 남자의 사랑과 일상을 따뜻하게 그려, 평범한 하루의 행복과 설렘을 느끼게 해 주는 영화입니다.</p>
+    <span>#행복</span>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 감정별 영화 추천 사이트</p>
+</footer>
+
+</body>
+</html>
