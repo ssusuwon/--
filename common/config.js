@@ -41,7 +41,7 @@ const SITE_CONFIG = {
       keywords: ["기쁨", "설렘", "행복", "로맨스", "사랑", "코미디"],
       color: "#e2876b",
       owner: "팀원3 이름",
-      url: ""
+            url: "기쁨_설렘_영화추천.html"
     },
     {
       id: "angry",
