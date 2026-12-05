@@ -21,7 +21,7 @@ const SITE_CONFIG = {
       keywords: ["우울", "위로", "슬픔", "외로움", "힐링", "눈물"],
       color: "#5b7db1",
       owner: "팀원1 이름",
-      url: "" // 예: "sad/index.html"
+            url: "sad/index.html"
     },
     {
       id: "thrill",
