@@ -1,0 +1,87 @@
+/* 우울/위로 페이지 전용 스타일 - 공통 레이아웃과 겹치지 않도록 #content 안에만 적용 */
+
+#content .hero {
+    padding: 60px 5%;
+}
+
+#content .hero h1 {
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+#content .hero p {
+    font-size: 20px;
+    line-height: 1.6;
+    max-width: 900px;
+}
+
+/* 영화 카드 3칸 그리드 */
+#content .movie-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 20px 5% 60px;
+}
+
+#content .movie-card {
+    background-color: #1f1f1f;
+    color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+#content .movie-card:hover {
+    transform: scale(1.03);
+}
+
+#content .movie-card img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+#content .movie-info {
+    padding: 16px;
+}
+
+#content .movie-info h2 {
+    font-size: 18px;
+    margin: 0 0 6px;
+}
+
+#content .meta {
+    font-size: 13px;
+    color: #b3b3b3;
+    margin: 0 0 10px;
+}
+
+#content .tagline,
+#content .desc {
+    font-size: 13px;
+    color: #d0d0d0;
+    line-height: 1.6;
+    margin: 0 0 8px;
+}
+
+#content .tag {
+    display: inline-block;
+    background-color: #e50914;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+/* 화면이 좁을 때(800px 이하) 한 줄에 하나씩 */
+@media (max-width: 800px) {
+    #content .movie-list {
+        grid-template-columns: 1fr;
+    }
+    #content .hero h1 {
+        font-size: 32px;
+    }
+}
