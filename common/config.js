@@ -31,7 +31,7 @@ const SITE_CONFIG = {
       keywords: ["스릴", "공포", "호러", "긴장", "무서운", "스릴러"],
       color: "#6b3fa0",
       owner: "팀원2 이름",
-      url: ""
+            url: "thriller.html"
     },
     {
       id: "happy",
