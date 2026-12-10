@@ -60,5 +60,5 @@ HTML, CSS, JavaScript, GitHub Pages
 
 ## 사이트 주소
 
-[(GitHub Pages 주소 입력)](https://github.com/ssusuwon/--/edit/main)
+https://github.com/ssusuwon/--/edit/main
 https://ssusuwon.github.io/--/
